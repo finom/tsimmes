@@ -32,7 +32,7 @@
     "@babel/core": "^7.29.17",
     "babel-preset-minify": "^0.5.2",
     "npm-check-updates": "^23.1.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.7",
     "uglify-js": "^3.19.3"
   }
 }
